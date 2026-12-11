@@ -19,6 +19,9 @@ CTO маленькой команды), прямо говорит, что ему
 - "first iOS hire"
 - "SwiftUI" (contract OR freelance) hiring
 - "iOS" "MVP" "looking for"
+- "AI" "iOS app" (founder OR "co-founder") "looking for"
+- "LLM" "iOS" (contract OR freelance)
+- "AI engineer" "mobile" (founder OR startup)
 
 ## X
 
@@ -28,6 +31,7 @@ CTO маленькой команды), прямо говорит, что ему
 - "need an iOS developer"
 - "hiring" "iOS" "contract"
 - "founding engineer" iOS
+- "AI" "iOS developer" hiring
 
 ## Площадки стартапов
 

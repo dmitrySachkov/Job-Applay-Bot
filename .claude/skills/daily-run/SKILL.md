@@ -53,10 +53,15 @@ description: Сценарий «вакансии». Ежедневный авт�
   - **AI Engineer / AI Product Engineer с мобильной или продуктовой частью** — основная работа
     встраивать LLM в пользовательский продукт (API Claude/OpenAI, стриминг ответов, промпты,
     tool use, AI-фичи в приложении), и в must-have есть iOS/Swift либо клиентская разработка,
-    которую закрывает опыт Дмитрия. Опора — Sonmelier, FamilyBudgetAI, Cadence (Claude API,
-    Cloud Functions), AIKYNETIX (on-device ML). Пропускать AI-роли, где ключевое — Python-бэкенд,
-    RAG/векторные БД, обучение/дообучение моделей, MLOps, evals-инфраструктура, data science:
-    Python у Дмитрия basic, этого опыта нет;
+    которую закрывает опыт Дмитрия. Подходят AI Engineer (mobile/product), iOS Engineer в
+    AI-продукте, Senior iOS с LLM-функциями. Опора — Sonmelier и Cadence (в App Store, Claude API),
+    FamilyBudgetAI, Job-Apply-Bot/Harness и ASO-система на Claude Code, AIKYNETIX (on-device ML);
+    подробно — раздел «Трек AI Engineer» в `config/confirmed_facts.md`. Пропускать AI-роли, где
+    ядро — ML-research, обучение моделей, MLOps, data science или Python-бэкенд как вся работа.
+    Уровень AI-ролей — только Middle / Middle+; Senior/Lead/Staff AI Engineer — пропускать.
+    Python, RAG, fine-tuning, векторные БД, evals Дмитрий изучает: в must-have они не стоп и в
+    лимит «одно незакрытое must-have» не входят, но если ВСЕ ключевые must-have из этого
+    списка — пропускать;
 - полностью remote (из Черногории / EU / любой точки); hybrid и office — пропускать,
   даже с relocation; US/Canada-only remote — пропускать;
   пометка "no visa sponsorship" вакансию НЕ исключает;
